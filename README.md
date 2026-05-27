@@ -24,3 +24,4 @@ uv run solana_wallet_scrape.py <WALLET_ADDRESS> --limit 500 --out wallet_transac
 - `transactions.csv` (or `--out`): detailed per-transaction rows
 - `transactions_summary.csv`: rollup summary for the wallet
 # solana_scrapper
+# solana_scrapper
