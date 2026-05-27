@@ -1,0 +1,2 @@
+# Example env values for solana_wallet_scrape.py
+RPC=https://example.solana-mainnet.quiknode.pro/your_quiknode_token/
